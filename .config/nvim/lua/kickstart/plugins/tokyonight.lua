@@ -19,7 +19,7 @@ return {
         typeStyle = {},
         transparent = false, -- do not set background color
         dimInactive = false, -- dim inactive window `:h hl-NormalNC`
-        terminalColors = true, -- define vim.g.terminal_color_{0,17}
+        terminalColors = false, -- define vim.g.terminal_color_{0,17}
         colors = { -- add/modify theme and palette colors
           palette = {},
           theme = { wave = {}, lotus = {}, dragon = {}, all = {} },
@@ -35,7 +35,8 @@ return {
       }
 
       -- setup must be called before loading
-      vim.cmd 'colorscheme carbonfox'
+      vim.cmd 'hi clear'
+      vim.cmd 'colorscheme brookstream'
     end,
   },
 }

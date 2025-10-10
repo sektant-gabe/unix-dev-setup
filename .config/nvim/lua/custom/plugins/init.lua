@@ -30,6 +30,7 @@ return {
       -- vim.cmd.colorscheme 'doom-one'
     end,
   },
+  { 'flazz/vim-colorschemes' },
   {
     'Civitasv/cmake-tools.nvim',
     opts = {},

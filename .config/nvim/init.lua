@@ -13,6 +13,7 @@ require 'options'
 -- [[ Basic Keymaps ]]
 require 'keymaps'
 
+vim.g.background = 'dark'
 -- [[ Install `lazy.nvim` plugin manager ]]
 require 'lazy-bootstrap'
 
