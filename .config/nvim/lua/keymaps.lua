@@ -27,8 +27,8 @@ vim.keymap.set('n', '<down>', '')
 vim.keymap.set('n', '<leader>w', '<cmd>:w<CR>', { desc = 'Save' })
 vim.keymap.set('n', '<leader>q', '<cmd>:q<CR>', { desc = 'Quit' })
 
-vim.keymap.set('n', '<leader>tl', '<cmd>:colorscheme mac_classic<CR>', { desc = 'Light Theme' })
-vim.keymap.set('n', '<leader>td', '<cmd>:colorscheme carbonfox<CR>', { desc = 'Dark Theme' })
+vim.keymap.set('n', '<leader>tl', '<cmd>:colorscheme chelalight<CR>', { desc = 'Light Theme' })
+vim.keymap.set('n', '<leader>td', '<cmd>:colorscheme brookstream<CR>', { desc = 'Dark Theme' })
 vim.keymap.set('n', '<leader>to', '<cmd>:so<CR>', { desc = 'Source config' })
 
 vim.keymap.set('n', 'o', "<cmd>:call append(line('.'), '')<CR>")

@@ -1,0 +1,24 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="BookmarksManager">
+        <option name="groups">
+          <GroupState>
+            <option name="name" value="Default (Template) Project" />
+          </GroupState>
+        </option>
+      </component>
+      <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+      <component name="WindowStateProjectService">
+        <state x="0" y="0" key="SettingsEditor.ideScale=70" timestamp="1759604235482">
+          <screen x="0" y="0" width="683" height="384" />
+        </state>
+        <state x="0" y="0" key="SettingsEditor.ideScale=70/0.0.683.384" timestamp="1759604235482" />
+      </component>
+    </defaultProject>
+  </component>
+</application>

@@ -2,9 +2,9 @@
 config-file = ?"~/.config/omarchy/current/theme/ghostty.conf"
 
 # Font
-font-family = "Source Code Pro"
+font-family = "CaskaydiaMono Nerd Font Mono"
 font-style = Regular
-font-size = 14
+font-size = 18
 
 # Window
 window-padding-x = 0

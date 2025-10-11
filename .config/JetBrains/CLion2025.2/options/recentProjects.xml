@@ -1,0 +1,26 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/CLionProjects/untitled1">
+          <value>
+            <RecentProjectMetaInfo frameTitle="untitled1 – main.cpp" opened="true" projectWorkspaceId="33c7aiidyAPHzwcf1dnvZy7OMpI">
+              <option name="activationTimestamp" value="1759855157364" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="CL-252.26830.83" />
+              <option name="buildTimestamp" value="1759338780000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="4" />
+              </option>
+              <frame x="1726" y="41" width="1706" height="1392" />
+              <option name="productionCode" value="CL" />
+              <option name="projectOpenTimestamp" value="1759604572165" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/CLionProjects/untitled1" />
+    <option name="lastProjectLocation" value="$USER_HOME$/CLionProjects" />
+  </component>
+</application>

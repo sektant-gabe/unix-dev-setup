@@ -1,0 +1,66 @@
+<application>
+  <component name="VimHistorySettings">
+    <history>
+      <history-cmd>
+        <entry encoding="base64">dw==</entry>
+      </history-cmd>
+    </history>
+  </component>
+  <component name="VimJumpsSettings">
+    <project id="untitled1-2e2de932">
+      <jump line="14" column="1" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="4" column="4" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="2" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="9" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+    </project>
+  </component>
+  <component name="VimMarksSettings">
+    <globalmarks />
+    <localmarks>
+      <file name="$USER_HOME$/CLionProjects/untitled1/main.cpp" timestamp="1759607401373">
+        <mark key="[" line="11" column="0" />
+        <mark key="]" line="11" column="0" />
+        <mark key="." line="11" column="0" />
+        <mark key="^" line="11" column="0" />
+      </file>
+    </localmarks>
+  </component>
+  <component name="VimRegisterSettings">
+    <registers>
+      <register name="0" type="LINE_WISE">
+        <text encoding="base64">ICAgIHJldHVybiAwOwp9Cg==</text>
+      </register>
+      <register name="1" type="LINE_WISE">
+        <text encoding="base64">Ly8gVElQIFRvIDxiPlJ1bjwvYj4gY29kZSwgcHJlc3MgPHNob3J0Y3V0IGFjdGlvbklkPSJSdW4iLz4gb3IgY2xpY2sgdGhlIDxpY29uIHNyYz0iQWxsSWNvbnMuQWN0aW9ucy5FeGVjdXRlIi8+IGljb24gaW4gdGhlIGd1dHRlci4K</text>
+      </register>
+      <register name="&quot;" type="LINE_WISE">
+        <text encoding="base64">ICAgIHJldHVybiAwOwp9Cg==</text>
+      </register>
+      <register name="2" type="LINE_WISE">
+        <text encoding="base64">ICAgIC8vIFRJUCBQcmVzcyA8c2hvcnRjdXQgYWN0aW9uSWQ9IlJlbmFtZUVsZW1lbnQiLz4gd2hlbiB5b3VyIGNhcmV0IGlzIGF0IHRoZSA8Yj5sYW5nPC9iPiB2YXJpYWJsZSBuYW1lIHRvIHNlZSBob3cgQ0xpb24gY2FuIGhlbHAgeW91IHJlbmFtZSBpdC4K</text>
+      </register>
+      <register name="3" type="LINE_WISE">
+        <text encoding="base64">ICAgICAgICAvLyBUSVAgUHJlc3MgPHNob3J0Y3V0IGFjdGlvbklkPSJEZWJ1ZyIvPiB0byBzdGFydCBkZWJ1Z2dpbmcgeW91ciBjb2RlLiBXZSBoYXZlIHNldCBvbmUgPGljb24gc3JjPSJBbGxJY29ucy5EZWJ1Z2dlci5EYl9zZXRfYnJlYWtwb2ludCIvPiBicmVha3BvaW50IGZvciB5b3UsIGJ1dCB5b3UgY2FuIGFsd2F5cyBhZGQgbW9yZSBieSBwcmVzc2luZyA8c2hvcnRjdXQgYWN0aW9uSWQ9IlRvZ2dsZUxpbmVCcmVha3BvaW50Ii8+Lgo=</text>
+      </register>
+      <register name=":" type="CHARACTER_WISE">
+        <text encoding="base64">dw==</text>
+      </register>
+      <register name="-" type="CHARACTER_WISE">
+        <text encoding="base64">fQ==</text>
+      </register>
+      <register name="." type="CHARACTER_WISE">
+        <text encoding="base64" />
+      </register>
+    </registers>
+  </component>
+  <component name="VimSearchSettings">
+    <search>
+      <last-offset encoding="base64" />
+      <last-dir encoding="base64">MQ==</last-dir>
+      <show-last encoding="base64">ZmFsc2U=</show-last>
+    </search>
+  </component>
+  <component name="VimVariables">
+    <vim-variables />
+  </component>
+</application>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE QtCreatorSession>
+<!-- Written by QtCreator 17.0.2, 2025-10-07T11:01:59. -->
+<qtcreator>
+ <data>
+  <variable>AutoTest.MessageFilter</variable>
+  <valuelist type="QVariantList">
+   <value type="int">2</value>
+   <value type="int">1</value>
+   <value type="int">22</value>
+   <value type="int">9</value>
+   <value type="int">20</value>
+   <value type="int">8</value>
+   <value type="int">3</value>
+   <value type="int">6</value>
+   <value type="int">15</value>
+   <value type="int">13</value>
+   <value type="int">16</value>
+   <value type="int">21</value>
+   <value type="int">12</value>
+   <value type="int">7</value>
+   <value type="int">10</value>
+   <value type="int">0</value>
+   <value type="int">4</value>
+   <value type="int">5</value>
+   <value type="int">14</value>
+   <value type="int">11</value>
+  </valuelist>
+ </data>
+ <data>
+  <variable>AutoTest.ShowDurations</variable>
+  <value type="bool">true</value>
+ </data>
+ <data>
+  <variable>CascadeSetActive</variable>
+  <value type="bool">false</value>
+ </data>
+ <data>
+  <variable>Color</variable>
+  <value type="QString">#666666</value>
+ </data>
+ <data>
+  <variable>DeployProjectDependencies</variable>
+  <value type="bool">false</value>
+ </data>
+ <data>
+  <variable>EditorSettings</variable>
+  <value type="QByteArray">AAAAD0VkaXRvck1hbmFnZXJWNQAAAAEAAABiAC8AaABvAG0AZQAvAHMAZQBrAHQAYQBuAHQALwBQAHIAbwBqAGUAYwB0AHMALwBjAGgAYQBwADIALQBwAHAAYwBwAHAALwBDAE0AYQBrAGUATABpAHMAdABzAC4AdAB4AHQAAAAMAAAAACAAAAACAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAFAAAAAEAAABiAC8AaABvAG0AZQAvAHMAZQBrAHQAYQBuAHQALwBQAHIAbwBqAGUAYwB0AHMALwBjAGgAYQBwADIALQBwAHAAYwBwAHAALwBDAE0AYQBrAGUATABpAHMAdABzAC4AdAB4AHQAAAAcAEMATQBhAGsAZQBMAGkAcwB0AHMALgB0AHgAdAAAABhDTWFrZVByb2plY3QuQ01ha2VFZGl0b3IAAAABfQAAAA1jdXJyZW50ZWRpdG9yAAAAYgAvAGgAbwBtAGUALwBzAGUAawB0AGEAbgB0AC8AUAByAG8AagBlAGMAdABzAC8AYwBoAGEAcAAyAC0AcABwAGMAcABwAC8AQwBNAGEAawBlAEwAaQBzAHQAcwAuAHQAeAB0AAAAMABDAE0AYQBrAGUAUAByAG8AagBlAGMAdAAuAEMATQBhAGsAZQBFAGQAaQB0AG8AcgAAACAAAAACAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAFAAAAAEAAACmAAAAYgAvAGgAbwBtAGUALwBzAGUAawB0AGEAbgB0AC8AUAByAG8AagBlAGMAdABzAC8AYwBoAGEAcAAyAC0AcABwAGMAcABwAC8AQwBNAGEAawBlAEwAaQBzAHQAcwAuAHQAeAB0AAAAGENNYWtlUHJvamVjdC5DTWFrZUVkaXRvcgAAACAAAAACAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAADgAAAAA=</value>
+ </data>
+ <data>
+  <variable>ProjectDependencies</variable>
+  <valuemap type="QVariantMap"/>
+ </data>
+ <data>
+  <variable>ProjectList</variable>
+  <valuelist type="QVariantList">
+   <value type="QString">/home/sektant/Projects/chap2-ppcpp/CMakeLists.txt</value>
+  </valuelist>
+ </data>
+ <data>
+  <variable>StartupProject</variable>
+  <value type="QString">/home/sektant/Projects/chap2-ppcpp/CMakeLists.txt</value>
+ </data>
+ <data>
+  <variable>value-ActiveMode</variable>
+  <value type="QString">Edit</value>
+ </data>
+ <data>
+  <variable>value-Breakpoints</variable>
+  <valuelist type="QVariantList"/>
+ </data>
+ <data>
+  <variable>value-DebuggerSeparateWidgetGeometry</variable>
+  <value type="QRect">100x30+0+0</value>
+ </data>
+ <data>
+  <variable>value-DefaultFormats</variable>
+  <valuemap type="QVariantMap"/>
+ </data>
+ <data>
+  <variable>value-Find</variable>
+  <valuemap type="QVariantMap">
+   <valuemap type="QVariantMap" key="AdvancedSearch">
+    <valuemap type="QVariantMap" key="All Projects">
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="Current File">
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="Current Project">
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="Files in All Project Directories">
+     <value type="QString" key="currentExclusionFilter"></value>
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="Files on Disk">
+     <value type="QString" key="currentExclusionFilter"></value>
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="Open Files">
+     <value type="QString" key="currentFilter"></value>
+    </valuemap>
+   </valuemap>
+  </valuemap>
+ </data>
+ <data>
+  <variable>value-IndividualFormats</variable>
+  <valuemap type="QVariantMap"/>
+ </data>
+ <data>
+  <variable>value-TaskWindow.Categories</variable>
+  <valuelist type="QVariantList">
+   <value type="QString">Task.Category.QmlAnalysis</value>
+  </valuelist>
+ </data>
+ <data>
+  <variable>value-TaskWindow.IncludeWarnings</variable>
+  <value type="bool">true</value>
+ </data>
+ <data>
+  <variable>value-Watchers</variable>
+  <valuelist type="QVariantList"/>
+ </data>
+ <data>
+  <variable>valueKeys</variable>
+  <valuelist type="QVariantList">
+   <value type="QString">ActiveMode</value>
+   <value type="QString">Breakpoints</value>
+   <value type="QString">DebuggerSeparateWidgetGeometry</value>
+   <value type="QString">DefaultFormats</value>
+   <value type="QString">Find</value>
+   <value type="QString">IndividualFormats</value>
+   <value type="QString">TaskWindow.Categories</value>
+   <value type="QString">TaskWindow.IncludeWarnings</value>
+   <value type="QString">Watchers</value>
+  </valuelist>
+ </data>
+</qtcreator>

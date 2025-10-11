@@ -1,0 +1,106 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="ChangeLaf">
+      <i c="1" l="1759606277018" />
+    </e>
+    <e n="CidrBuildRunToolbar">
+      <i c="1" l="1759604607508" />
+    </e>
+    <e n="CloseProject">
+      <i c="1" l="1759604559378" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="7" l="1759606305028" />
+    </e>
+    <e n="EditorDelete">
+      <i c="1" l="1759605271673" />
+    </e>
+    <e n="EditorDown">
+      <i c="8" l="1759604888031" />
+    </e>
+    <e n="EditorEscape">
+      <i c="3" l="1759606305752" />
+    </e>
+    <e n="EditorUp">
+      <i c="6" l="1759604888521" />
+    </e>
+    <e n="ExternalSystem.ProjectRefreshAction">
+      <i c="1" l="1759607466376" />
+    </e>
+    <e n="JumpToLastWindow">
+      <i c="11" l="1759606087359" />
+    </e>
+    <e n="MoreRunToolbarActions">
+      <i c="1" l="1759606014756" />
+    </e>
+    <e n="Run">
+      <i c="1" l="1759604601929" />
+    </e>
+    <e n="SaveAll">
+      <i c="1" l="1759607407504" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="8" l="1759607470259" />
+    </e>
+    <e n="ShowSettings">
+      <i c="11" l="1759607471627" />
+    </e>
+    <e n="ToggleBookmark">
+      <i c="2" l="1759604373881" />
+    </e>
+    <e n="ToggleLineBreakpoint">
+      <i c="1" l="1759605338818" />
+    </e>
+    <e n="WelcomeScreen.Plugins">
+      <i c="2" l="1759606310385" />
+    </e>
+    <e n="WelcomeScreen.RemoveSelected">
+      <i c="1" l="1759604566202" />
+    </e>
+    <e n="WelcomeScreen.Settings">
+      <i c="1" l="1759604217749" />
+    </e>
+    <e n="com.intellij.codeInsight.documentation.render.DocRenderer$ToggleRenderingAction">
+      <i c="11" l="1759607394393" />
+    </e>
+    <e n="com.intellij.ide.actions.QuickChangeLookAndFeel$LafChangeAction">
+      <i c="1" l="1759606285048" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="1" l="1759606290426" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="3" l="1759607410628" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="1" l="1759604611398" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="6" l="1759604845859" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.ActionGroupPanelWrapper$6">
+      <i c="2" l="1759604568513" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.welcomeScreen.WelcomeScreenComponentFactory$4">
+      <i c="1" l="1759604213482" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="1" l="1759604698188" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="1" l="1759607314880" />
+    </e>
+    <e n="com.intellij.ui.NotificationBalloonActionProvider$5">
+      <i c="3" l="1759606272908" />
+    </e>
+    <e n="com.intellij.xdebugger.impl.breakpoints.RemoveBreakpointGutterIconAction">
+      <i c="2" l="1759606170300" />
+    </e>
+    <e n="com.jetbrains.cidr.project.ui.popup.ProjectFixWrappingAction">
+      <i c="1" l="1759604592506" />
+    </e>
+    <e n="com.maddyhome.idea.vim.group.NotificationService$notifyAboutShortcutConflict$2">
+      <i c="1" l="1759607414775" />
+    </e>
+  </component>
+</application>
