@@ -59,11 +59,13 @@ return {
 
       -- Document existing key chains
       spec = {
-        { '<leader>s', group = '[S]earch' },
-        { '<leader>t', group = '[T]oggle' },
-        { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
-        { '<leader>b', group = '[B]uild CMake' },
-        { '<leader>m', group = '[M]ake' },
+        { '<leader>s', group = '+Search' },
+        { '<leader>t', group = '+Toggle' },
+        { '<leader>H', group = '+Git Hunk', mode = { 'n', 'v' } },
+        { '<leader>h', group = '+Harpoon' },
+        { '<leader>c', group = '+CMake' },
+        { '<leader>l', group = '+LSP Code Actions' },
+        { '<leader>d', group = '+Debug' },
       },
     },
   },

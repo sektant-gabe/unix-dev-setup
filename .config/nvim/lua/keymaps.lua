@@ -6,7 +6,6 @@
 vim.keymap.set('n', '<Esc>', '<cmd>nohlsearch<CR>')
 
 -- Diagnostic keymaps
-vim.keymap.set('n', '<leader>D', vim.diagnostic.setloclist, { desc = '[D]iagnostic quickfix list' })
 
 -- Exit terminal mode in the builtin terminal with a shortcut that is a bit easier
 -- for people to discover. Otherwise, you normally need to press <C-\><C-n>, which
@@ -20,14 +19,17 @@ vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' }
 vim.keymap.set('x', '<leader>p', [["_dP]])
 
 -- TIP: Disable arrow keys in normal mode
-vim.keymap.set('n', '<left>', '<cmd>echo "Use h to move!!"<CR>')
-vim.keymap.set('n', '<right>', '<cmd>echo "Use l to move!!"<CR>')
-vim.keymap.set('n', '<up>', '<cmd>echo "Use k to move!!"<CR>')
-vim.keymap.set('n', '<down>', '<cmd>echo "Use j to move!!"<CR>')
+vim.keymap.set('n', '<left>', '')
+vim.keymap.set('n', '<right>', '')
+vim.keymap.set('n', '<up>', '')
+vim.keymap.set('n', '<down>', '')
 
-vim.keymap.set('n', '<leader>w', '<cmd>:w<CR>', { desc = ':[W]rite file' })
-vim.keymap.set('n', '<leader>q', '<cmd>:q<CR>', { desc = ':[Q]uit' })
-vim.keymap.set('n', '<leader>so', '<cmd>:so<CR>', { desc = '[SO]urce config' })
+vim.keymap.set('n', '<leader>w', '<cmd>:w<CR>', { desc = 'Save' })
+vim.keymap.set('n', '<leader>q', '<cmd>:q<CR>', { desc = 'Quit' })
+
+vim.keymap.set('n', '<leader>tl', '<cmd>:colorscheme mac_classic<CR>', { desc = 'Light Theme' })
+vim.keymap.set('n', '<leader>td', '<cmd>:colorscheme carbonfox<CR>', { desc = 'Dark Theme' })
+vim.keymap.set('n', '<leader>to', '<cmd>:so<CR>', { desc = 'Source config' })
 
 vim.keymap.set('n', 'o', "<cmd>:call append(line('.'), '')<CR>")
 vim.keymap.set('n', 'O', "<cmd>:call append(line('.')-1, '')<CR>")
@@ -50,6 +52,12 @@ vim.keymap.set('n', '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper win
 -- [[ Basic Autocommands ]]
 --  See `:help lua-guide-autocommands`
 
+vim.keymap.set('n', '<leader>cb', '<cmd>:CMakeBuild<CR>', { desc = 'Build' })
+vim.keymap.set('n', '<leader>ci', '<cmd>:CMakeInstall<CR>', { desc = 'Install' })
+vim.keymap.set('n', '<leader>cr', '<cmd>:CMakeRun<CR>', { desc = 'Run' })
+
+vim.keymap.set('i', 'jk', '<Esc>', { silent = true })
+vim.keymap.set('i', 'kj', '<Esc>', { silent = true })
 -- Highlight when yanking (copying) text
 
 --  Try it with `yap` in normal mode
@@ -71,13 +79,13 @@ vim.g.undotree_SetFocusWhenToggle = 1
 -- save horizontal space
 vim.g.undotree_ShortIndicators = 1
 
-vim.keymap.set('n', 'H', '^', { silent = true, desc = 'start of line' })
-vim.keymap.set('n', 'L', '$', { silent = true, desc = 'end of line' })
+vim.keymap.set('n', 'H', '^', { silent = true, desc = 'Start of line' })
+vim.keymap.set('n', 'L', '$', { silent = true, desc = 'End of line' })
 vim.keymap.set('n', 'Y', 'y$', { desc = 'Yank to end of line' })
 vim.keymap.set('n', 'D', 'd$', { desc = 'Delete to end of line' })
 
-vim.keymap.set('v', 'H', '^', { silent = true, desc = 'start of line' })
-vim.keymap.set('v', 'L', '$', { silent = true, desc = 'end of line' })
+vim.keymap.set('v', 'H', '^', { silent = true, desc = 'Start of line' })
+vim.keymap.set('v', 'L', '$', { silent = true, desc = 'End of line' })
 
 vim.keymap.set('n', '<C-Up>', ':resize +2<CR>', { desc = 'Increase window height' })
 vim.keymap.set('n', '<C-Down>', ':resize -2<CR>', { desc = 'Decrease window height' })
@@ -91,10 +99,10 @@ vim.keymap.set('n', '<A-j>', ':m .+1<CR>==', { desc = 'Move line down' })
 vim.keymap.set('n', '<A-k>', ':m .-2<CR>==', { desc = 'Move line up' })
 vim.keymap.set('v', '<A-j>', ":m '>+1<CR>gv=gv", { desc = 'Move selection down' })
 vim.keymap.set('v', '<A-k>', ":m '<-2<CR>gv=gv", { desc = 'Move selection up' })
-
+vim.keymap.set('n', '<leader>tD', '<cmd>lua vim.diagnostic.enable()<cr>', { desc = 'Enable Diagnostics' })
+vim.keymap.set('n', '<leader>td', '<cmd>lua vim.diagnostic.disable()<cr>', { desc = 'Disable Diagnostics' })
 -- Buffer navigation
 vim.keymap.set('n', '<leader><Tab>', ':bnext<CR>', { desc = 'Next buffer' })
-vim.keymap.set('n', '<leader>S<Tab>', ':bprevious<CR>', { desc = 'Previous buffer' })
 
 -- Performance improvements
 vim.opt.redrawtime = 10000

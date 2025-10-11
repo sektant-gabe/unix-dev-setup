@@ -36,7 +36,7 @@ return {
 
       -- setup must be called before loading
       vim.cmd 'hi clear'
-      vim.cmd 'colorscheme brookstream'
+      vim.cmd 'colorscheme carbonfox'
     end,
   },
 }
